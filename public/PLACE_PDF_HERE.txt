@@ -1,0 +1,9 @@
+Place your PDF resume here as: SonaliRanaResume_PM.pdf
+
+This file is referenced in the resume data at:
+- src/lib/resume-data.ts (assets.pdfUrl)
+
+The PDF will be available at:
+- /SonaliRanaResume_PM.pdf
+
+Once you add the PDF, you can delete this placeholder file.
